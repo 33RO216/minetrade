@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MineTrade - Premium Minecraft Trading Platform</title>
+    <meta name="description" content="The most advanced and secure platform for trading Minecraft items, accounts, and services.">
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">M</span>
+                MineTrade
+            </a>
+            
+            <div class="search-bar">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                <input type="text" placeholder="Search for items, users, or services..." id="searchInput">
+            </div>
+
+            <div class="nav-links">
+                <a href="#" class="nav-link active">Market</a>
+                <a href="profile.html" class="nav-link">My Trades</a>
+                <a href="login.html" class="btn btn-primary" id="loginBtn" style="text-decoration: none;">Connect Account</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-glow"></div>
+        <div class="hero-content">
+            <span class="badge">Next-Gen Trading</span>
+            <h1>Trade Minecraft Assets with <span class="text-gradient">Absolute Security</span></h1>
+            <p>Join thousands of players exchanging legendary gear, rare blocks, and exclusive services on the most trusted decentralized trading platform.</p>
+            <div class="hero-actions">
+                <button class="btn btn-primary btn-lg">Explore Market</button>
+                <a href="create-listing.html" class="btn btn-secondary btn-lg" style="text-decoration: none;">Create Listing</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Marketplace -->
+    <main class="marketplace">
+        <div class="market-header">
+            <h2>Live Listings</h2>
+            <div class="filters" id="categoryFilters">
+                <button class="filter-btn active" data-category="all">All Items</button>
+                <button class="filter-btn" data-category="gear">Gear & Weapons</button>
+                <button class="filter-btn" data-category="blocks">Rare Blocks</button>
+                <button class="filter-btn" data-category="enchants">Enchantments</button>
+                <button class="filter-btn" data-category="potions">Potions</button>
+                <button class="filter-btn" data-category="spawners">Spawners</button>
+                <button class="filter-btn" data-category="services">Services</button>
+            </div>
+        </div>
+
+        <div class="grid-container" id="tradesGrid">
+            <!-- Trade Cards will be injected here by JavaScript -->
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="logo-icon">M</span>
+                    MineTrade
+                </div>
+                <p>Not affiliated with Mojang AB or Microsoft. Safe, secure, and fast trading for the Minecraft community.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-column">
+                    <h3>Marketplace</h3>
+                    <a href="#">Browse</a>
+                    <a href="#">Categories</a>
+                    <a href="#">Leaderboard</a>
+                </div>
+                <div class="link-column">
+                    <h3>Support</h3>
+                    <a href="#">Help Center</a>
+                    <a href="#">Trust & Safety</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 MineTrade. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
